@@ -1,0 +1,116 @@
+{
+  "tutorview": {
+    "provider": "tutorview",
+    "catalogModified": false,
+    "catalogSha256": "e5c3609a3591ce9a6c3c1f545856a416d6a65540350481c0a50d338d908c64a2",
+    "total": 11618,
+    "integratedTotal": 11615,
+    "reviewTotal": 3,
+    "verification": "Source matching and route validation only; external file availability, contents and permissions not audited.",
+    "classes": {
+      "A-Level": 1930,
+      "Baby Class": 82,
+      "General": 5,
+      "Middle Class": 87,
+      "O-Level": 4181,
+      "P1": 282,
+      "P2": 277,
+      "P3": 342,
+      "P4": 376,
+      "P5": 392,
+      "P6": 421,
+      "P7": 1349,
+      "Tertiary": 1788,
+      "Top Class": 103
+    },
+    "placements": {
+      "class_resource_fallback": 7899,
+      "class_resource_subject": 1399,
+      "general_fallback": 5,
+      "resource_type_fallback": 1927,
+      "subject_fallback": 385
+    }
+  },
+  "exoticnotes": {
+    "provider": "exoticnotes",
+    "catalogModified": false,
+    "catalogSha256": "e5c3609a3591ce9a6c3c1f545856a416d6a65540350481c0a50d338d908c64a2",
+    "total": 5583,
+    "integratedTotal": 5583,
+    "reviewTotal": 0,
+    "verification": "Source matching and route validation only; external file availability, contents and permissions not audited.",
+    "classes": {
+      "A-Level": 832,
+      "General": 92,
+      "Nursery": 158,
+      "O-Level": 854,
+      "Primary": 3646,
+      "Tertiary": 1
+    },
+    "placements": {
+      "class_resource_fallback": 5491,
+      "general_fallback": 92
+    }
+  },
+  "teacherac": {
+    "provider": "teacherac",
+    "catalogModified": false,
+    "catalogSha256": "e5c3609a3591ce9a6c3c1f545856a416d6a65540350481c0a50d338d908c64a2",
+    "total": 3748,
+    "integratedTotal": 3748,
+    "reviewTotal": 0,
+    "verification": "Source matching and route validation only; external file availability, contents and permissions not audited.",
+    "classes": {
+      "O-Level": 79,
+      "P1": 15,
+      "P2": 26,
+      "P3": 50,
+      "P4": 30,
+      "P5": 36,
+      "P6": 29,
+      "P7": 48,
+      "Primary": 3421,
+      "Top Class": 14
+    },
+    "placements": {
+      "class_resource_fallback": 3500,
+      "class_resource_subject": 135,
+      "resource_type_fallback": 45,
+      "subject_fallback": 68
+    }
+  },
+  "mukalele": {
+    "provider": "mukalele",
+    "catalogModified": false,
+    "catalogSha256": "e5c3609a3591ce9a6c3c1f545856a416d6a65540350481c0a50d338d908c64a2",
+    "total": 3684,
+    "integratedTotal": 3684,
+    "reviewTotal": 0,
+    "verification": "Source matching and route validation only; external file availability, contents and permissions not audited.",
+    "classes": {
+      "Baby Class": 11,
+      "Middle Class": 13,
+      "P1": 32,
+      "P2": 22,
+      "P3": 20,
+      "P4": 38,
+      "P5": 42,
+      "P6": 47,
+      "P7": 144,
+      "S1": 160,
+      "S2": 190,
+      "S3": 264,
+      "S4": 1379,
+      "S5": 208,
+      "S6": 1098,
+      "Tertiary": 2,
+      "Top Class": 14
+    },
+    "placements": {
+      "class_resource_fallback": 2,
+      "class_resource_subject": 2444,
+      "resource_type_fallback": 965,
+      "subject_fallback": 273
+    }
+  }
+}

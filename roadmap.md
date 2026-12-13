@@ -1,9 +1,10 @@
 # Repository app import
 
 ## Remaining Beta batch integration
-- [ ] Audit TutorView, ExoticNotes, Teacher.ac, and Mukalele and emit validated provider overlays.
-- [ ] Test URL scope, conservative classification, repeatability, discovery, search, and source preservation.
+- [x] Audit TutorView, ExoticNotes, Teacher.ac, and Mukalele; verify all 38 existing overlays match deterministic generation and save reports.
+- [x] Test URL scope, conservative classification, repeatability, discovery, search, and source preservation (40 TypeScript provider tests and 41 Python tests passed; one historical-audit check skipped).
 - [ ] Verify all four providers through live shelves, search, and document navigation.
+- [x] Keep New Documents (Beta) unchanged, as requested.
 
 ## Asbat integration
 - [x] Audit Asbat links and emit separate overlays with validated curriculum destinations.

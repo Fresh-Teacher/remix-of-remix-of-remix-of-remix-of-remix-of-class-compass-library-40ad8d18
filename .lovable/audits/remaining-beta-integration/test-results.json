@@ -1,0 +1,29 @@
+{
+  "typescript": {
+    "passed": 73,
+    "suites": {
+      "remaining-beta-integration": 16,
+      "asbat-integration": 13,
+      "sharebility-integration": 11,
+      "beta-sites": 8,
+      "beta-library-links": 8,
+      "class-integrations": 6,
+      "p4-integration": 11
+    },
+    "workers": 1,
+    "fullCatalogTimeoutMilliseconds": 60000
+  },
+  "python": {
+    "passed": 41,
+    "skipped": 1,
+    "suites": {
+      "remaining-beta-integration": 5,
+      "class-integrations": 10,
+      "google-classification": 18,
+      "asbat-integration": 4,
+      "sharebility-integration": 4
+    },
+    "skipReason": "Historical Google availability audit is absent"
+  },
+  "externalAvailabilityAudited": false
+}

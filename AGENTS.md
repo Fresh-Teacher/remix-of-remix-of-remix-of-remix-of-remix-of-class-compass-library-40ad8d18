@@ -43,3 +43,4 @@ use the editor.
 - Keep public download-manager URL recognition in library-download-links.ts; sharing it between visibility and streaming avoids hidden extensionless records without introducing circular imports.
 - Emit Asbat overlays with scripts/integrate-asbat.py using the shared conservative provider classification and an asbat- prefix; validate source matches and real destinations without changing hosted catalogs or other providers.
 - Emit remaining Beta providers with scripts/integrate-remaining-beta.py, staging all providers before writes and using separate alphanumeric provider prefixes; this preserves source catalogs and prevents partial validation rollouts.
+- Verify batch audits against regenerated overlay bytes and keep provider regression tests in src/test; this prevents stale summaries from becoming integration evidence.
