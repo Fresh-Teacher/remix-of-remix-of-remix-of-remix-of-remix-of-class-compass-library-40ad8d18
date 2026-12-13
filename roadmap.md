@@ -3,7 +3,8 @@
 ## Remaining Beta batch integration
 - [x] Audit TutorView, ExoticNotes, Teacher.ac, and Mukalele; verify all 38 existing overlays match deterministic generation and save reports.
 - [x] Test URL scope, conservative classification, repeatability, discovery, search, and source preservation (40 TypeScript provider tests and 41 Python tests passed; one historical-audit check skipped).
-- [ ] Verify all four providers through live shelves, search, and document navigation.
+- [x] Verify all four providers through live shelves, search, and document navigation, including original URLs and visible download controls.
+- [ ] Complete live global-search pagination verification when the search catalog fetch succeeds; the Primary Seven check returned “Library search is unavailable” with a fetch error. Automated pagination tests passed.
 - [x] Keep New Documents (Beta) unchanged, as requested.
 
 ## Asbat integration

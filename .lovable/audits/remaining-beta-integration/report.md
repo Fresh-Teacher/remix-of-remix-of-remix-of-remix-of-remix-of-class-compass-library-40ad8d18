@@ -31,4 +31,8 @@ The existing Beta site-menu and library-link suites also passed all 16 tests, co
 
 The earlier Google class and Primary Four integration suites passed all 17 tests. Total TypeScript regression checks in this verification: 73 passed.
 
-Live-browser results are recorded after checks finish. URL validation and visible download controls do not establish external file contents, permissions, availability, or successful downloads. New Documents (Beta) remains unchanged by user decision.
+Live-browser shelf filtering, thumbnail links, document detail navigation, original-file URLs, visible download controls, global search discovery, and return-to-search navigation passed for all four providers, including Teacher.ac.
+
+The additional Primary Seven global-search pagination check did not complete: the page returned “Library search is unavailable. Please try again.” and a fetch error. Automated pagination tests passed, but live pagination remains unverified pending a successful catalog fetch. This run does not establish which individual fetch failed.
+
+URL validation and visible download controls do not establish external file contents, permissions, availability, successful downloads, or fully loaded reader contents. New Documents (Beta) remains unchanged by user decision.
